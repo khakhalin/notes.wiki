@@ -29,10 +29,19 @@
 * MML - 12 chapters
 * Kuhn Johnson - 20 chapters
 * ESLII - 18 chapters
-* Algos Sedgewick - about 30 small chapters
+* Algorithms bhy Sedgewick - about 30 small chapters
 * Cracking the code interview - 17 chapters + general info
 
-About 100 chapters total. Or about 3 months if one faithfully reads a chapter a day.
+Above books are about 100 chapters total. Or about 3 months if one faithfully reads a chapter a day.
 
-* Algos Erickson - 12 long chapters
+Second priority books:
+
+* [Deep larning by Ian Goodfellow et al](http://www.deeplearningbook.org/) (full pdf)
+* [Pattern recognition and ML by Christopher Bishop](https://www.microsoft.com/en-us/research/publication/pattern-recognition-machine-learning/) (full pdf)
+* [Foundations of ML by M. Mohri et al](https://cs.nyu.edu/~mohri/mlbook/) (full pdf) - more mathy?
+* [ML book by K.P. Murphy](https://www.cs.ubc.ca/~murphyk/MLbook/)
+
+Third priority books:
+
+* Algorithms by Erickson - 12 long chapters
 
