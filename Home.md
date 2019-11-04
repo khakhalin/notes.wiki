@@ -1,13 +1,16 @@
-## Things to describe:
+## Topics in math and low-level ML:
 
-* Large-scale clustering; [[tSNE]], [[UMAP]] (read [this](https://medium.com/@nikolay.oskolkov/how-to-program-umap-from-scratch-e6eff67f55fe) and [this](https://towardsdatascience.com/how-exactly-umap-works-13e3040e1668))
 * Support vector machines
 * Random forest
+* Large-scale clustering; [[tSNE]], [[UMAP]] (read [this](https://medium.com/@nikolay.oskolkov/how-to-program-umap-from-scratch-e6eff67f55fe) and [this](https://towardsdatascience.com/how-exactly-umap-works-13e3040e1668))
 * Resampling techniques: [[SMOTE]], [[isotonic regression]], [[Platt scaling]]
 * Kalman filter (and its friends)
+
+## Topics in algorithms:
+
 * Hungarian algorithm
 
-## Things to study:
+## Topics in deep ML:
 
 * Lottery ticket hypothesis
 * Network distillation
