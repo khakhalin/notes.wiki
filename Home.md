@@ -10,3 +10,16 @@
 * Resampling techniques: [[SMOTE]], [[isotonic regression]], [[Platt scaling]]
 * Kalman filter (and its friends)
 * Hungarian algorithm
+
+## Books:
+
+* VLMS - 19 chapters
+* MML - 12 chapters
+* Kuhn Johnson - 20 chapters
+* ESLII - 18 chapters
+* Algos Sedgewick - about 30 small chapters
+* Cracking the code interview - 17 chapters + general info
+
+About 100 chapters total. 3 months if one faithfully reads a chapter a day.
+
+* Algos Erickson - 12 long chapters
