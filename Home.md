@@ -1,4 +1,4 @@
-## Topics in math and low-level ML:
+## Topics in math and classic ML:
 
 * Support vector machines
 * Random forest
